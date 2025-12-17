@@ -1,0 +1,56 @@
+TECH LEAD DECISIONS - MonkeyType Clone
+========================================
+
+KEY ARCHITECTURAL DECISIONS:
+
+1. NO BACKEND FOR MVP
+   - localStorage handles all persistence
+   - History, settings, themes stored client-side
+   - Keeps scope tight, ships faster
+   - Can add backend sync later if needed
+
+2. ZUSTAND FOR STATE
+   - Rejected Redux (too much boilerplate for this)
+   - Rejected Context (re-render issues with typing)
+   - Zustand: minimal, performant, typescript-friendly
+
+3. CSS MODULES + CSS VARIABLES FOR THEMING
+   - No styled-components runtime cost
+   - CSS variables enable theme switching without re-render
+   - Simple, browser-native, fast
+
+4. INLINE TYPING UX
+   - Words display and input occupy same visual space
+   - Character-by-character tracking for accuracy
+   - This is the core differentiator of MonkeyType's UX
+
+5. COMPONENT STRUCTURE
+   - Flat hierarchy, no prop drilling nightmare
+   - Stores handle cross-component state
+   - Hooks encapsulate reusable logic
+
+PERFORMANCE REQUIREMENTS:
+- Sub-100ms input latency (critical for typing test)
+- Use refs for character tracking, not state
+- Memoize word components aggressively
+- Lazy load non-default wordlists
+
+EXPLICITLY OUT OF SCOPE (MVP):
+- Authentication
+- Leaderboards
+- Multiplayer
+- Backend API
+- Account sync
+
+TECH STACK FINAL:
+- React 18 + TypeScript
+- Vite (build)
+- Zustand (state)
+- CSS Modules (styling)
+- Vitest (testing)
+- localStorage (persistence)
+
+ESTIMATED BUNDLE SIZE: <200KB gzipped
+
+FILES CREATED:
+- /ARCHITECTURE.md (full technical spec)

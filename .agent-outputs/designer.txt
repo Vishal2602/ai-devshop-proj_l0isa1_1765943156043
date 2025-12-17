@@ -1,0 +1,66 @@
+DESIGNER OUTPUT - Riley
+========================
+
+TASK: Create design system for MonkeyType Clone
+
+INPUTS REVIEWED:
+- PROJECT_PLAN.md: PM's feature list including 7 typing modes, results analytics, theme system, smooth caret, hotkey support
+- ARCHITECTURE.md: Tech Lead's React component structure with CSS Modules and CSS variables for theming
+
+FILES CREATED:
+
+1. /DESIGN.md - Comprehensive Design System Documentation
+   - Design philosophy: Minimalism with purpose, whitespace as functional element
+   - Color palette: 6 theme presets (Default Dark, Light, Nord, Dracula, Monokai, Olive)
+   - Typography: Roboto Mono for typing (monospace), Inter for UI (sans-serif)
+   - Type scale from 12px captions to 48px WPM display
+   - Component designs for all ARCHITECTURE.md components
+   - Spacing system (4px base unit)
+   - Animation tokens and keyframes
+   - Accessibility: WCAG AA contrast, focus states, reduced motion support
+   - Responsive breakpoints: Mobile (<640px), Tablet (640-1024px), Desktop (>1024px)
+
+2. /src/styles/variables.css - CSS Custom Properties Implementation
+   - All color tokens for theming
+   - Typography scale and font stacks
+   - Spacing scale (--space-1 through --space-24)
+   - Border radius and shadow tokens
+   - Animation durations and timing functions
+   - 5 complete theme presets via [data-theme] attributes
+   - @keyframes for caret-blink, fade-up, shake, pulse
+   - Reduced motion media query
+   - Base reset styles
+
+DESIGN-ARCHITECTURE ALIGNMENT:
+
+The design system directly supports the Tech Lead's component architecture:
+
+| Architecture Component    | Design Support                                    |
+|---------------------------|---------------------------------------------------|
+| TypingArea.tsx            | Character-level color states (correct/error/untyped) |
+| WordDisplay.tsx           | Typography scale, --typing-* tokens               |
+| Caret.tsx                 | 3 caret styles, --caret-* tokens, blink animation |
+| Timer.tsx                 | --text-2xl for numerals, pulse animation          |
+| ModeSelector.tsx          | Text buttons with hover/active states             |
+| ResultsPanel.tsx          | --results-* tokens, fade-up animation             |
+| ThemeSelector.tsx         | 5 preset themes + custom theme CSS variable structure |
+| Header.tsx / Footer.tsx   | Fixed height tokens, z-index scale                |
+
+The ThemeConfig interface maps directly to CSS variables:
+- background -> --bg-color
+- text -> --text-color
+- primary -> --primary-color
+- secondary -> --text-secondary
+- error -> --error-color
+- caret -> --caret-color
+
+KEY DESIGN DECISIONS:
+
+1. Dark-first: Default theme reduces eye strain for extended typing sessions
+2. Monospace typing: Character-aligned fonts enable accurate caret positioning
+3. Golden yellow accent: High visibility without being harsh on dark backgrounds
+4. Generous whitespace: Typing area is visually isolated to maximize focus
+5. Subtle animations: 0.1s caret movement, 0.4s results entrance - fast enough to feel responsive
+6. CSS variables over JS: No runtime cost for theming, instant theme switching
+
+The design system enables the PM's requirements while staying true to the minimalistic MonkeyType aesthetic. All tokens are implemented as CSS custom properties, allowing the React components to simply reference variables without additional styling logic.

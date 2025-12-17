@@ -1,0 +1,54 @@
+PM KEY DECISIONS - MonkeyType Clone
+=====================================
+
+PROJECT TYPE: Typing Test Web Application
+
+CORE FEATURES (15 total):
+1. Words Mode - random word typing
+2. Time Mode - 15/30/60/120 seconds + custom
+3. Punctuation Mode
+4. Numbers Mode
+5. Quote Mode
+6. Custom Mode - user-provided text
+7. Zen Mode - free typing
+8. Results Page (WPM, accuracy, characters, consistency, time)
+9. Typing History with user accounts
+10. Theme System (pre-built + custom)
+11. Smooth Caret (configurable)
+12. Hotkey Support
+13. Multi-language Wordlists (British English default)
+14. Inline Typing Interface
+15. User Accounts (registration/login)
+
+ARCHITECTURE DECISIONS:
+- Inline typing: words and input in same visual space (key UX requirement)
+- Minimalistic design: clean, distraction-free interface
+- Account system required for history persistence
+- Local storage for theme/preference persistence (guest users)
+
+MILESTONES (6 total):
+1. Foundation - setup, layout, inline typing, words mode
+2. Core Test Modes - time, punctuation, numbers, quotes
+3. Special Modes & Results - custom, zen, results page
+4. Customization - themes, caret, hotkeys
+5. User Accounts & History - auth, history storage
+6. Polish & Launch - optimization, testing
+
+OUT OF SCOPE:
+- Mobile-specific layouts
+- Multiplayer/racing modes
+- Leaderboards
+- Social features
+
+SUCCESS METRICS:
+- All 7 typing modes functional
+- Metrics accurate within 1% margin
+- Page load <2s, input lag <50ms
+- Theme system + custom themes working
+- User history saves/retrieves correctly
+
+TECH STACK RECOMMENDATION:
+- Frontend: React or Vue (reactive UI for real-time typing feedback)
+- Backend: Node.js/Express or similar lightweight server
+- Database: PostgreSQL or MongoDB for user data
+- Default wordlist: British English
