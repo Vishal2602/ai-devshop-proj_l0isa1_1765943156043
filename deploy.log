@@ -1,0 +1,44 @@
+Vercel CLI 50.1.0
+Loading scopes…
+Searching for existing projects…
+Auto-detected Project Settings (Vite):
+- Build Command: vite build
+- Development Command: vite --port $PORT
+- Install Command: `yarn install`, `pnpm install`, `npm install`, or `bun install`
+- Output Directory: dist
+Linked to vishal2602s-projects/proj_l0isa1_1765943156043 (created .vercel and added it to .gitignore)
+> Connecting GitHub repository: https://github.com/Vishal2602/ai-devshop-proj_l0isa1_1765943156043
+> Connected
+Deploying vishal2602s-projects/proj_l0isa1_1765943156043
+Uploading [--------------------] (0.0B/445.8KB)
+Uploading [=====---------------] (120.7KB/445.8KB)
+Uploading [==========----------] (228.8KB/445.8KB)
+Uploading [===============-----] (349.7KB/445.8KB)
+Uploading [====================] (445.8KB/445.8KB)
+Inspect: https://vercel.com/vishal2602s-projects/proj_l0isa1_1765943156043/3tru7659CKpkhtRMordEreUVWGQP [2s]
+Production: https://projl0isa11765943156043-1p21k4wdn-vishal2602s-projects.vercel.app [2s]
+https://projl0isa11765943156043-1p21k4wdn-vishal2602s-projects.vercel.appQueued...
+Queued...
+Building: Running build in Portland, USA (West) – pdx1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Previous build caches not available.
+Building: Downloading 47 deployment files...
+Building: Running "vercel build"
+Building: Vercel CLI 50.0.1
+Building: Installing dependencies...
+Building: added 66 packages in 2s
+Building: 9 packages are looking for funding
+Building: run `npm fund` for details
+Building: Running "npm run build"
+Building: > monkeytype-clone@1.0.0 build
+Building: > vite build
+Building: vite v7.3.0 building client environment for production...
+Building: transforming...
+[2K[1A[2K[GProduction: https://projl0isa11765943156043-1p21k4wdn-vishal2602s-projects.vercel.app [13s]
+Completing...
+Aliased: https://projl0isa11765943156043.vercel.app [13s]
+
+Common next commands:
+- `vercel inspect projl0isa11765943156043-1p21k4wdn-vishal2602s-projects.vercel.app --logs`
+- `vercel redeploy projl0isa11765943156043-1p21k4wdn-vishal2602s-projects.vercel.app`
